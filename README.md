@@ -1,3 +1,5 @@
+
+
 # COVID-19-history-data-of-31-provinces-in-China
 This project consists of the COVID-2019 confirmed,suspected and dead cases of 31-situations in China mainland.  
 
@@ -31,7 +33,7 @@ if __name__ == "__main__":
     spider.download('20200116', '20200304') # set the crawling date range
     
  ```
- And the data is stored in `Data2.csv`
+ And the data is stored in `Data.csv`
 ## Data Processing 
 
 The data processing is wrote in `data_processing.ipynb`, you can get the above data csv files by running this ipynb.
